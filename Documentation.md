@@ -13,7 +13,7 @@ is running is readily available to copy and paste into your own app.
 The app is simple to use. Just select a demo from the list on the left and then 
 interact with the components on the right. Some demos are as simple as displaying
 a single widget from the Qt Widgets framework. Other demos provide examples of 
-how Shotgun platform components are commonly wired up for used in production apps. 
+how Shotgun platform components are commonly wired up for use in production apps. 
 
 ![Example Demo](images/delegate_demo.png)
 
@@ -22,6 +22,6 @@ how Shotgun platform components are commonly wired up for used in production app
 New demos will be added as new components are added to the platform and as time 
 permits. If there is a common pattern of component usage or a demo that you'd 
 like to see, please let us know by sending an email to 
-[support@shotgunsoftware.com](mailto:support@shotgunsoftware.com). 
+[support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
 
 
