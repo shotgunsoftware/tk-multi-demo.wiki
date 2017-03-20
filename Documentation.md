@@ -24,4 +24,14 @@ permits. If there is a common pattern of component usage or a demo that you'd
 like to see, please let us know by sending an email to 
 [support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
 
+## Installation
 
+To install the demo app, run the following command:
+
+```
+tank install_app project tk-shell tk-multi-demo
+```
+
+Once installed, you can run the following command to launch the app:
+
+`./tank demos`
