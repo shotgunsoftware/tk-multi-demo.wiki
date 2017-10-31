@@ -21,8 +21,7 @@ how Shotgun platform components are commonly wired up for use in production apps
 
 New demos will be added as new components are added to the platform and as time 
 permits. If there is a common pattern of component usage or a demo that you'd 
-like to see, please let us know by sending an email to 
-[support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
+like to see, please let us know by sending an email to support@shotgunsoftware.com.
 
 ## Installation
 
