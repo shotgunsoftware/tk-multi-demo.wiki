@@ -6,6 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.3.4
 **2022-July-14**
 
+Updated minimum required version of tk-framework-qtwidgets.
+
+# v1.3.4
+**2022-July-14**
+
 Add demos for new qtwidgets modules: sg_qicons and sg_qwidgets
 
 # v1.3.3
